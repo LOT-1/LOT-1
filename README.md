@@ -1,16 +1,20 @@
-## Hi there 👋
+# LOT-1
 
-<!--
-**LOT-1/LOT-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+写点东西，然后把它跑起来。
+Tools for the A-share market, built to be checkable rather than persuasive.
 
-Here are some ideas to get you started:
+### 在做
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[步天 · butian](https://github.com/LOT-1/butian)** —— A 股量化系统。5,580 只票、8.8 年日线，每天收盘后出一份能照着下的单。
+
+它最花时间的部分不是选股，是把自己证伪：单票满仓、高频换手、五档止损、宽度择时，这些"看起来能赚更多"的方案全被九年数据否掉了，负结果和中英文记录一并留在仓库里。
+
+### 一点偏好
+
+- 数字要能对回原始来源，对不上就是错的
+- 结论先给，过程附后
+- 没跑过回测的想法，只能算猜想
+
+---
+
+偶尔写点别的，大多和把东西真的做出来有关。
